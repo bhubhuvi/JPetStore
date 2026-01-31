@@ -1,0 +1,13 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1768364747308,4860,HTTP Request1,200,OK,Thread Group 1-1,text,true,,4980,238,1,1,https://www.blazedemo.com/,2166,0,1388
+1768364747308,2177,HTTP Request1-0,302,Found,Thread Group 1-1,text,true,,223,119,1,1,http://www.blazedemo.com/,2166,0,1388
+1768364749489,2679,HTTP Request1-1,200,OK,Thread Group 1-1,text,true,,4757,119,1,1,https://www.blazedemo.com/,2677,0,1938
+1768364752172,1159,HTTP Request2,200,OK,Thread Group 1-1,text,true,,4980,238,1,1,https://www.blazedemo.com/,291,0,0
+1768364752172,291,HTTP Request2-0,302,Found,Thread Group 1-1,text,true,,223,119,1,1,http://www.blazedemo.com/,291,0,0
+1768364752464,867,HTTP Request2-1,200,OK,Thread Group 1-1,text,true,,4757,119,1,1,https://www.blazedemo.com/,865,0,0
+1768364753332,846,HTTP Request2,200,OK,Thread Group 1-1,text,true,,4980,238,1,1,https://www.blazedemo.com/,316,0,0
+1768364753332,316,HTTP Request2-0,302,Found,Thread Group 1-1,text,true,,223,119,1,1,http://www.blazedemo.com/,316,0,0
+1768364753649,529,HTTP Request2-1,200,OK,Thread Group 1-1,text,true,,4757,119,1,1,https://www.blazedemo.com/,502,0,0
+1768364754180,750,HTTP Request2,200,OK,Thread Group 1-1,text,true,,4980,238,1,1,https://www.blazedemo.com/,272,0,0
+1768364754180,272,HTTP Request2-0,302,Found,Thread Group 1-1,text,true,,223,119,1,1,http://www.blazedemo.com/,272,0,0
+1768364754453,477,HTTP Request2-1,200,OK,Thread Group 1-1,text,true,,4757,119,1,1,https://www.blazedemo.com/,476,0,0
